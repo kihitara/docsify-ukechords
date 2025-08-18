@@ -1,0 +1,2787 @@
+[
+  {
+    "name": "C",
+    "frets": [0, 0, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "C#",
+    "frets": [1, 1, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Cm",
+    "frets": [0, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cdim",
+    "frets": [4, 2, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Cdim7",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Csus2",
+    "frets": [0, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Csus4",
+    "frets": [0, 0, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Csus4",
+    "frets": [0, 0, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "C7sus4",
+    "frets": [0, 0, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Calt",
+    "frets": [4, 3, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Caug",
+    "frets": [1, 0, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "C5",
+    "frets": [0, 0, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "C6",
+    "frets": [0, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "C69",
+    "frets": [0, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "C7",
+    "frets": [0, 0, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C7b5",
+    "frets": [3, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "C9",
+    "frets": [0, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C9b5",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Caug9",
+    "frets": [1, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C7b9",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C7b9#5",
+    "frets": [1, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C7#9",
+    "frets": [0, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C11",
+    "frets": [3, 1, 2, 3],
+    "baseFret": 5
+  },
+  {
+    "name": "C9#11",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "C13",
+    "frets": [2, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C13b9",
+    "frets": [2, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "C13b5b9",
+    "frets": [2, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Cb13b9",
+    "frets": [1, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Cb13#9",
+    "frets": [1, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmaj7",
+    "frets": [0, 0, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmaj7b5",
+    "frets": [4, 3, 1, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Cmaj7#5",
+    "frets": [1, 0, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmaj9",
+    "frets": [0, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmaj11",
+    "frets": [3, 1, 3, 3],
+    "baseFret": 5
+  },
+  {
+    "name": "Cmaj13",
+    "frets": [2, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Cm6",
+    "frets": [2, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cm7",
+    "frets": [3, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cm7b5",
+    "frets": [3, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cm9",
+    "frets": [1, 1, 1, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Cm69",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Cm9b5",
+    "frets": [2, 2, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Cm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 5
+  },
+  {
+    "name": "Cmmaj7",
+    "frets": [4, 2, 2, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Cmmaj7b5",
+    "frets": [4, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmmaj9",
+    "frets": [2, 1, 1, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Cmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 5
+  },
+  {
+    "name": "Cadd9",
+    "frets": [0, 2, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Cmadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Db",
+    "frets": [1, 1, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm",
+    "frets": [1, 4, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbdim",
+    "frets": [4, 2, 1, 2],
+    "baseFret": 3
+  },
+  {
+    "name": "Dbdim7",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbsus2",
+    "frets": [1, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbsus4",
+    "frets": [1, 1, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7sus4",
+    "frets": [1, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbalt",
+    "frets": [0, 1, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbaug",
+    "frets": [2, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Db6",
+    "frets": [1, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Db69",
+    "frets": [1, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7",
+    "frets": [1, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7b5",
+    "frets": [0, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbaug7",
+    "frets": [2, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db9",
+    "frets": [1, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db9b5",
+    "frets": [0, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbaug9",
+    "frets": [2, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7b9",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7b9#5",
+    "frets": [2, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db7#9",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db11",
+    "frets": [3, 1, 2, 3],
+    "baseFret": 6
+  },
+  {
+    "name": "Db9#11",
+    "frets": [0, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db13",
+    "frets": [3, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Db13b9",
+    "frets": [4, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Db13b5b9",
+    "frets": [4, 2, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbb13b9",
+    "frets": [2, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbb13#9",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmaj7",
+    "frets": [1, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmaj7b5",
+    "frets": [0, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmaj7#5",
+    "frets": [2, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmaj9",
+    "frets": [1, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmaj11",
+    "frets": [3, 1, 3, 3],
+    "baseFret": 6
+  },
+  {
+    "name": "Dbmaj13",
+    "frets": [3, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm6",
+    "frets": [1, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm7",
+    "frets": [1, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm7b5",
+    "frets": [0, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm9",
+    "frets": [1, 3, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm69",
+    "frets": [1, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm9b5",
+    "frets": [0, 3, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 6
+  },
+  {
+    "name": "Dbmmaj7",
+    "frets": [1, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmmaj7b5",
+    "frets": [0, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmmaj9",
+    "frets": [1, 3, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 6
+  },
+  {
+    "name": "Dbadd9",
+    "frets": [1, 3, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dbmadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 4
+  },
+  {
+    "name": "D",
+    "frets": [2, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "D#",
+    "frets": [3, 3, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm",
+    "frets": [2, 2, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Ddim",
+    "frets": [4, 2, 1, 2],
+    "baseFret": 4
+  },
+  {
+    "name": "Ddim7",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dsus2",
+    "frets": [1, 3, 4, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Dsus4",
+    "frets": [0, 2, 3, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "D7sus4",
+    "frets": [2, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dalt",
+    "frets": [4, 3, 1, 2],
+    "baseFret": 4
+  },
+  {
+    "name": "Daug",
+    "frets": [3, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "D6",
+    "frets": [2, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "D69",
+    "frets": [2, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "D7",
+    "frets": [2, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D7b5",
+    "frets": [1, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Daug7",
+    "frets": [3, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D9",
+    "frets": [2, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D9b5",
+    "frets": [1, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Daug9",
+    "frets": [3, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D7b9",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D7b9#5",
+    "frets": [3, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D7#9",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "D11",
+    "frets": [0, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D9#11",
+    "frets": [1, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D13",
+    "frets": [4, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "D13b9",
+    "frets": [4, 2, 1, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "D13b5b9",
+    "frets": [4, 2, 3, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Db13b9alt",
+    "frets": [3, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Db13#9",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Dmaj7",
+    "frets": [2, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmaj7b5",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmaj7#5",
+    "frets": [3, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmaj9",
+    "frets": [2, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmaj11",
+    "frets": [0, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmaj13",
+    "frets": [4, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm6",
+    "frets": [2, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm7",
+    "frets": [2, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm7b5",
+    "frets": [1, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm9",
+    "frets": [2, 4, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm69",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm9b5",
+    "frets": [1, 4, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Dm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 7
+  },
+  {
+    "name": "Dmmaj7",
+    "frets": [2, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmmaj7b5",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmmaj9",
+    "frets": [2, 4, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Dmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 7
+  },
+  {
+    "name": "Dadd9",
+    "frets": [1, 3, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Dmadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 5
+  },
+  {
+    "name": "Eb",
+    "frets": [0, 3, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebm",
+    "frets": [3, 3, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebdim",
+    "frets": [2, 3, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebdim7",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebsus2",
+    "frets": [3, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebsus4",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7sus4",
+    "frets": [3, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebalt",
+    "frets": [4, 3, 1, 2],
+    "baseFret": 5
+  },
+  {
+    "name": "Ebaug",
+    "frets": [0, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb6",
+    "frets": [3, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb69",
+    "frets": [0, 0, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7",
+    "frets": [3, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7b5",
+    "frets": [2, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebaug7",
+    "frets": [4, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb9",
+    "frets": [0, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb9b5",
+    "frets": [0, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebaug9",
+    "frets": [0, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7b9",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7b9#5",
+    "frets": [0, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb7#9",
+    "frets": [0, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb11",
+    "frets": [3, 1, 2, 3],
+    "baseFret": 8
+  },
+  {
+    "name": "Eb9#11",
+    "frets": [0, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb13",
+    "frets": [0, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb13b9",
+    "frets": [0, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb13b5b9",
+    "frets": [2, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebb13b9",
+    "frets": [0, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebb13#9",
+    "frets": [0, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebmaj7",
+    "frets": [1, 1, 1, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Ebmaj7b5",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebmaj7#5",
+    "frets": [2, 1, 1, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Ebmaj9",
+    "frets": [0, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebmaj11",
+    "frets": [3, 1, 3, 3],
+    "baseFret": 8
+  },
+  {
+    "name": "Ebmaj13",
+    "frets": [0, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebm6",
+    "frets": [3, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebm7",
+    "frets": [3, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebm7b5",
+    "frets": [2, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebm9",
+    "frets": [2, 4, 1, 3],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebm69",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebm9b5",
+    "frets": [1, 4, 1, 3],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 8
+  },
+  {
+    "name": "Ebmmaj7",
+    "frets": [2, 2, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebmmaj7b5",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebmmaj9",
+    "frets": [2, 4, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Ebmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 8
+  },
+  {
+    "name": "Ebadd9",
+    "frets": [0, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ebmadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 6
+  },
+  {
+    "name": "E",
+    "frets": [1, 4, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Em",
+    "frets": [0, 4, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Edim",
+    "frets": [3, 4, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Edim7",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Esus2",
+    "frets": [4, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Esus4",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "E7sus4",
+    "frets": [2, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Ealt",
+    "frets": [4, 3, 1, 2],
+    "baseFret": 6
+  },
+  {
+    "name": "Eaug",
+    "frets": [1, 0, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "E6",
+    "frets": [1, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E69",
+    "frets": [1, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E7",
+    "frets": [1, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E7b5",
+    "frets": [1, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eaug7",
+    "frets": [1, 2, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "E9",
+    "frets": [1, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E9b5",
+    "frets": [1, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Eaug9",
+    "frets": [1, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "E7b9",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E7b9#5",
+    "frets": [1, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "E7#9",
+    "frets": [1, 2, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "E11",
+    "frets": [1, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "E9#11",
+    "frets": [1, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "E13",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "E13b9",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "E13b5b9",
+    "frets": [3, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb13b9alt",
+    "frets": [1, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Eb13#9",
+    "frets": [1, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj7",
+    "frets": [1, 3, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj7b5",
+    "frets": [1, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj7#5",
+    "frets": [1, 3, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj9",
+    "frets": [1, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj11",
+    "frets": [1, 3, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Emaj13",
+    "frets": [1, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Em6",
+    "frets": [0, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Em7",
+    "frets": [0, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Em7b5",
+    "frets": [0, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Em9",
+    "frets": [0, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Em69",
+    "frets": [0, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Em9b5",
+    "frets": [0, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Em11",
+    "frets": [0, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Emmaj7",
+    "frets": [0, 3, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Emmaj7b5",
+    "frets": [0, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Emmaj9",
+    "frets": [0, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Emmaj11",
+    "frets": [0, 3, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Eadd9",
+    "frets": [1, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Emadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 7
+  },
+  {
+    "name": "F",
+    "frets": [2, 0, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "F#",
+    "frets": [3, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm",
+    "frets": [1, 0, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fdim",
+    "frets": [3, 4, 3, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Fdim7",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Fsus2",
+    "frets": [0, 0, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fsus4",
+    "frets": [3, 0, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "F7sus4",
+    "frets": [3, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Falt",
+    "frets": [1, 4, 4, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Faug",
+    "frets": [2, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "F6",
+    "frets": [2, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F69",
+    "frets": [2, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F7",
+    "frets": [2, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F7b5",
+    "frets": [2, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Faug7",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "F9",
+    "frets": [2, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F9b5",
+    "frets": [2, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Faug9",
+    "frets": [2, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "F7b9",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F7b9#5",
+    "frets": [2, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "F7#9",
+    "frets": [2, 3, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "F11",
+    "frets": [1, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "F9#11",
+    "frets": [2, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "F13",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "F13b9",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "F13b5b9",
+    "frets": [3, 2, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Fb13#9",
+    "frets": [2, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj7",
+    "frets": [2, 4, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj7b5",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj7#5",
+    "frets": [2, 4, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj9",
+    "frets": [0, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj11",
+    "frets": [2, 4, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmaj13",
+    "frets": [0, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm6",
+    "frets": [1, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm7",
+    "frets": [1, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm7b5",
+    "frets": [1, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm9",
+    "frets": [1, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm69",
+    "frets": [1, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm9b5",
+    "frets": [1, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Fm11",
+    "frets": [1, 3, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmmaj7",
+    "frets": [1, 4, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmmaj7b5",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmmaj9",
+    "frets": [1, 4, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmmaj11",
+    "frets": [1, 4, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Fadd9",
+    "frets": [0, 0, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Fmadd9",
+    "frets": [0, 3, 2, 1],
+    "baseFret": 3
+  },
+  {
+    "name": "Gb",
+    "frets": [3, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm",
+    "frets": [2, 1, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbdim",
+    "frets": [2, 0, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbdim7",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbsus2",
+    "frets": [1, 1, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbsus4",
+    "frets": [4, 1, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7sus4",
+    "frets": [4, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbalt",
+    "frets": [3, 0, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbaug",
+    "frets": [3, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb6",
+    "frets": [3, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb69",
+    "frets": [3, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7",
+    "frets": [3, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7b5",
+    "frets": [3, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbaug7",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Gb9",
+    "frets": [1, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb9b5",
+    "frets": [1, 0, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbaug9",
+    "frets": [1, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7b9",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7b9#5",
+    "frets": [0, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb7#9",
+    "frets": [2, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb11",
+    "frets": [3, 4, 4, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb9#11",
+    "frets": [1, 0, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb13",
+    "frets": [1, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb13b9",
+    "frets": [0, 3, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb13b5b9",
+    "frets": [0, 3, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbb13b9",
+    "frets": [0, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbb13#9",
+    "frets": [3, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbmaj7",
+    "frets": [2, 4, 1, 3],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmaj7b5",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmaj7#5",
+    "frets": [2, 4, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmaj9",
+    "frets": [1, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbmaj11",
+    "frets": [2, 4, 3, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmaj13",
+    "frets": [1, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm6",
+    "frets": [1, 3, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm7",
+    "frets": [2, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm7b5",
+    "frets": [2, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm9",
+    "frets": [1, 1, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm69",
+    "frets": [2, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm9b5",
+    "frets": [1, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbm11",
+    "frets": [2, 4, 4, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbmmaj7",
+    "frets": [1, 4, 1, 3],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmmaj7b5",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbmmaj9",
+    "frets": [1, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbmmaj11",
+    "frets": [1, 4, 3, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Gbadd9",
+    "frets": [1, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gbmadd9",
+    "frets": [1, 1, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "G",
+    "frets": [0, 2, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G#",
+    "frets": [3, 1, 2, 1],
+    "baseFret": 3
+  },
+  {
+    "name": "Gm",
+    "frets": [0, 2, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gdim",
+    "frets": [0, 1, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gdim7",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gsus2",
+    "frets": [0, 2, 3, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gsus4",
+    "frets": [0, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "G7sus4",
+    "frets": [0, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Galt",
+    "frets": [4, 1, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gaug",
+    "frets": [0, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G6",
+    "frets": [0, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G69",
+    "frets": [2, 2, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G7",
+    "frets": [0, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G7b5",
+    "frets": [0, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gaug7`",
+    "frets": [0, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G9",
+    "frets": [2, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G9b5",
+    "frets": [2, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gaug9",
+    "frets": [2, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G7b9",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G7b9#5",
+    "frets": [1, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G7#9",
+    "frets": [3, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G11",
+    "frets": [2, 0, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G9#11",
+    "frets": [2, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G13",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G13b9",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "G13b5b9",
+    "frets": [1, 4, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb13b9alt",
+    "frets": [1, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gb13#9",
+    "frets": [4, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj7",
+    "frets": [0, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj7b5",
+    "frets": [0, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj7#5`",
+    "frets": [0, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj9",
+    "frets": [2, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj11",
+    "frets": [2, 0, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmaj13",
+    "frets": [2, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm6",
+    "frets": [0, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm7",
+    "frets": [0, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm7b5",
+    "frets": [0, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm9",
+    "frets": [3, 2, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm69",
+    "frets": [2, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm9b5",
+    "frets": [3, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gm11",
+    "frets": [2, 0, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmmaj7",
+    "frets": [0, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmmaj7b5",
+    "frets": [0, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmmaj9",
+    "frets": [3, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmmaj11",
+    "frets": [2, 0, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Gadd9",
+    "frets": [2, 2, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Gmadd9",
+    "frets": [3, 2, 3, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab",
+    "frets": [1, 3, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm",
+    "frets": [1, 3, 4, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abdim",
+    "frets": [1, 2, 4, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abdim7",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Absus2",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Absus4",
+    "frets": [1, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7sus4",
+    "frets": [1, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Abalt",
+    "frets": [4, 1, 3, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Abaug",
+    "frets": [1, 0, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab6",
+    "frets": [1, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab69",
+    "frets": [3, 3, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7",
+    "frets": [1, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7b5",
+    "frets": [1, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abaug7",
+    "frets": [1, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab9",
+    "frets": [3, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab9b5",
+    "frets": [3, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abaug9",
+    "frets": [3, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7b9",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7b9#5",
+    "frets": [2, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab7#9",
+    "frets": [4, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab11",
+    "frets": [3, 1, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab9#11",
+    "frets": [3, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab13",
+    "frets": [2, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Ab13b9",
+    "frets": [1, 4, 1, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Ab13b5b9",
+    "frets": [1, 4, 1, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Abb13b9",
+    "frets": [2, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abb13#9",
+    "frets": [4, 3, 1, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Abmaj7",
+    "frets": [1, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmaj7b5",
+    "frets": [1, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmaj7#5",
+    "frets": [1, 4, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmaj9",
+    "frets": [3, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmaj11",
+    "frets": [3, 1, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmaj13",
+    "frets": [0, 0, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm6",
+    "frets": [1, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm7",
+    "frets": [1, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm7b5",
+    "frets": [1, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm9",
+    "frets": [4, 3, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm69",
+    "frets": [3, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm9b5",
+    "frets": [4, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Abm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmmaj7",
+    "frets": [1, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmmaj7b5",
+    "frets": [1, 2, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmmaj9",
+    "frets": [4, 3, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Abadd9",
+    "frets": [3, 3, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Abmadd9",
+    "frets": [4, 3, 4, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "A",
+    "frets": [2, 1, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "A#",
+    "frets": [3, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Am",
+    "frets": [2, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Adim",
+    "frets": [1, 2, 4, 2],
+    "baseFret": 2
+  },
+  {
+    "name": "Adim7",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Asus2",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Asus4",
+    "frets": [2, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "A7sus4",
+    "frets": [0, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Aalt",
+    "frets": [1, 2, 4, 3],
+    "baseFret": 2
+  },
+  {
+    "name": "Aaug",
+    "frets": [2, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "A6",
+    "frets": [2, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "A69",
+    "frets": [4, 4, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "A7",
+    "frets": [0, 1, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "A7b5",
+    "frets": [2, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Aaug7",
+    "frets": [0, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "A9",
+    "frets": [0, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "A9b5",
+    "frets": [4, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Aaug9",
+    "frets": [0, 1, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "A7b9",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "A7b9#5",
+    "frets": [0, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "A7#9",
+    "frets": [0, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "A11",
+    "frets": [4, 2, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "A9#11",
+    "frets": [4, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "A13",
+    "frets": [0, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "A13b9",
+    "frets": [0, 1, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "A13b5b9",
+    "frets": [1, 4, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab13b9alt",
+    "frets": [0, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Ab13#9",
+    "frets": [0, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj7",
+    "frets": [1, 1, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj7b5",
+    "frets": [2, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj7#5",
+    "frets": [1, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj9",
+    "frets": [1, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj11",
+    "frets": [4, 2, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Amaj13",
+    "frets": [1, 1, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Am6",
+    "frets": [1, 4, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Am7",
+    "frets": [0, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Am7b5",
+    "frets": [2, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Am9",
+    "frets": [0, 0, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Am69",
+    "frets": [4, 4, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Am9b5",
+    "frets": [4, 2, 2, 1],
+    "baseFret": 2
+  },
+  {
+    "name": "Am11",
+    "frets": [4, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ammaj7",
+    "frets": [1, 0, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Ammaj7b5",
+    "frets": [2, 3, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Ammaj9",
+    "frets": [1, 0, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Ammaj11",
+    "frets": [4, 2, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Aadd9",
+    "frets": [2, 1, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Amadd9",
+    "frets": [2, 0, 0, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb",
+    "frets": [3, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm",
+    "frets": [3, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbdim",
+    "frets": [3, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbdim7",
+    "frets": [0, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbsus2",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbsus4",
+    "frets": [3, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7sus4",
+    "frets": [1, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbalt",
+    "frets": [3, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbaug",
+    "frets": [3, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb6",
+    "frets": [0, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb69",
+    "frets": [0, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7",
+    "frets": [1, 2, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7b5",
+    "frets": [1, 2, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbaug7",
+    "frets": [1, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb9",
+    "frets": [1, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb9b5",
+    "frets": [1, 2, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbaug9",
+    "frets": [1, 2, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7b9",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7b9#5",
+    "frets": [1, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb7#9",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb11",
+    "frets": [3, 1, 2, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Bb9#11",
+    "frets": [1, 2, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb13",
+    "frets": [1, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb13b9",
+    "frets": [1, 2, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb13b5b9",
+    "frets": [1, 4, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbb13b9",
+    "frets": [1, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbb13#9",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmaj7",
+    "frets": [3, 2, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmaj7b5",
+    "frets": [3, 2, 0, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmaj7#5",
+    "frets": [3, 2, 2, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmaj9",
+    "frets": [2, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmaj11",
+    "frets": [3, 1, 3, 3],
+    "baseFret": 3
+  },
+  {
+    "name": "Bbmaj13",
+    "frets": [2, 2, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm6",
+    "frets": [0, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm7",
+    "frets": [1, 1, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm7b5",
+    "frets": [1, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm9",
+    "frets": [1, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm69",
+    "frets": [0, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm9b5",
+    "frets": [1, 1, 0, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 3
+  },
+  {
+    "name": "Bbmmaj7",
+    "frets": [3, 1, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmmaj7b5",
+    "frets": [2, 1, 0, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmmaj9",
+    "frets": [2, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 3
+  },
+  {
+    "name": "Bbadd9",
+    "frets": [3, 2, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bbmadd9",
+    "frets": [3, 1, 1, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "B",
+    "frets": [4, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm",
+    "frets": [4, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bdim",
+    "frets": [4, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bdim7",
+    "frets": [1, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bsus2",
+    "frets": [1, 3, 4, 1],
+    "baseFret": 4
+  },
+  {
+    "name": "Bsus4",
+    "frets": [4, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "B7sus4",
+    "frets": [2, 4, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Balt",
+    "frets": [4, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Baug",
+    "frets": [0, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "B6",
+    "frets": [1, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "B69",
+    "frets": [1, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B7",
+    "frets": [2, 3, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "B7b5",
+    "frets": [2, 3, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Baug7",
+    "frets": [2, 3, 3, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "B9",
+    "frets": [2, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B9b5",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Baug9",
+    "frets": [2, 3, 3, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B7b9",
+    "frets": [2, 3, 2, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "B7b9#5",
+    "frets": [2, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "B7#9",
+    "frets": [1, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B11",
+    "frets": [2, 3, 0, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B9#11",
+    "frets": [2, 3, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B13",
+    "frets": [2, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "B13b9",
+    "frets": [2, 3, 4, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "B13b5b9",
+    "frets": [1, 0, 1, 0],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb13b9alt",
+    "frets": [2, 3, 3, 3],
+    "baseFret": 1
+  },
+  {
+    "name": "Bb13#9",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 2
+  },
+  {
+    "name": "Bmaj7",
+    "frets": [4, 3, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmaj7b5",
+    "frets": [4, 3, 1, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmaj7#5",
+    "frets": [4, 3, 3, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmaj9",
+    "frets": [3, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmaj11",
+    "frets": [3, 3, 0, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmaj13",
+    "frets": [3, 3, 4, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm6",
+    "frets": [1, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm7",
+    "frets": [2, 2, 2, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm7b5",
+    "frets": [2, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm9",
+    "frets": [2, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm69",
+    "frets": [1, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm9b5",
+    "frets": [2, 2, 1, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bm11",
+    "frets": [3, 1, 2, 2],
+    "baseFret": 4
+  },
+  {
+    "name": "Bmmaj7",
+    "frets": [4, 2, 2, 1],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmmaj7b5",
+    "frets": [3, 2, 1, 2],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmmaj9",
+    "frets": [3, 2, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmmaj11",
+    "frets": [3, 1, 3, 2],
+    "baseFret": 4
+  },
+  {
+    "name": "Badd9",
+    "frets": [4, 3, 2, 4],
+    "baseFret": 1
+  },
+  {
+    "name": "Bmadd9",
+    "frets": [2, 0, 0, 2],
+    "baseFret": 1
+  }
+]
