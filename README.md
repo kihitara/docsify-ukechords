@@ -49,6 +49,17 @@ These are features I want to include, but them not being there doesn't break thi
 
   Not sure if this is possible given the strict nature of lines in the song sheets, but it would be nice to have it be better on smaller screens. For now, turn your phone sideways and it all works. :D
 
+## Installing the plugin
+
+In your Docsify `index.html`, include:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/kihitara/docsify-ukechords@v1.0/docsify-ukechords.js"></script>
+```
+
+> [!TIP]
+> This will be near the bottom of your `index.html` file directly above the closing `</body>` tag.
+
 ## Making a chord chart
 
 This is an example of a chord chart:
