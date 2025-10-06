@@ -24,8 +24,9 @@ These are current known issues that I'm working on getting fixed.
 
 * None currently.
 
-## Resolved issues
+## Resolved issues / updates
 
+* **Added chords** - 06/09/25 - Calt2, Fmaj7alt
 * **Some chords were not showing even if they were in the library** - fixed 14/08/25
 
   The regular expression to identify chords was too restrictive. Replaced with a more flexible regular expression which matches the root note and then accepts any subsequent characters.
